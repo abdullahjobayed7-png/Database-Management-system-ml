@@ -1,0 +1,11 @@
+INSERT INTO StudentInformation
+    (StudentID, StudentName, Department, Semester,
+     PhoneNumber, Address)
+VALUES ('S-101', 'Rahim Ahmed', 'CSE', '3rd',
+        '01712345678', 'Dhaka');
+UPDATE StudentInformation
+SET Semester = '4th'
+WHERE StudentID = 'S-101';
+DELETE FROM StudentInformation
+WHERE StudentID = 'S-109';
+SELECT * FROM StudentInformation;
