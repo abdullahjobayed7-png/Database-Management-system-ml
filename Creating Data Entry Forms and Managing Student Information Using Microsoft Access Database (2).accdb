@@ -1,0 +1,10 @@
+-- Search a student by name
+SELECT * FROM StudentInformation
+WHERE StudentName LIKE '*Fatema*';
+-- Update phone number
+UPDATE StudentInformation
+SET PhoneNumber = '01812345678'
+WHERE StudentID = 'S-102';
+-- Delete a record
+DELETE FROM StudentInformation
+WHERE StudentID = 'S-115';
