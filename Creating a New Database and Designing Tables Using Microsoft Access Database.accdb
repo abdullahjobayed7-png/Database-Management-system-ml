@@ -1,0 +1,19 @@
+CREATE TABLE Departments (
+    DepartmentID AUTOINCREMENT PRIMARY KEY,
+    DepartmentName TEXT(60) NOT NULL,
+    Location TEXT(60)
+);
+CREATE TABLE Employees (
+    EmployeeID AUTOINCREMENT PRIMARY KEY,
+    EmployeeName TEXT(60) NOT NULL,
+    Designation TEXT(40),
+    Salary CURRENCY,
+    Phone TEXT(15),
+    DepartmentID LONG
+);
+INSERT INTO Departments (DepartmentName, Location)
+VALUES ('Information Technology', 'Dhaka');
+INSERT INTO Employees
+    (EmployeeName, Designation, Salary, Phone, DepartmentID)
+VALUES ('Arif Chowdhury', 'System Analyst', 65000,
+        '01711223344', 1);
