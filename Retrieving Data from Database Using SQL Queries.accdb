@@ -1,0 +1,11 @@
+-- All records
+SELECT * FROM StudentInformation;
+-- Only CSE students, sorted by name
+SELECT StudentID, StudentName, Department, Semester
+FROM StudentInformation
+WHERE Department = 'CSE'
+ORDER BY StudentName ASC;
+-- Students of 3rd semester
+SELECT StudentID, StudentName, PhoneNumber
+FROM StudentInformation
+WHERE Semester = '3rd';
