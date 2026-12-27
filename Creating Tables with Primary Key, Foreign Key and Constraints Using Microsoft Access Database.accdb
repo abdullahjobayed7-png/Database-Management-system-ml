@@ -1,0 +1,15 @@
+CREATE TABLE Department (
+    DepartmentID LONG PRIMARY KEY,
+    DepartmentName TEXT(60) NOT NULL
+);
+CREATE TABLE Student (
+    StudentID TEXT(10) PRIMARY KEY,
+    StudentName TEXT(60) NOT NULL,
+    Age INTEGER CHECK (Age >= 15),
+    DepartmentID LONG,
+    CONSTRAINT fk_student_department
+        FOREIGN KEY (DepartmentID)
+        REFERENCES Department (DepartmentID)
+);
+INSERT INTO Department VALUES (1, 'Computer Science');
+INSERT INTO Student VALUES ('S-201', 'Nusrat Jahan', 20, 1);
