@@ -1,0 +1,5 @@
+-- Query used as the record source of the report
+SELECT StudentID, StudentName, Department,
+       Semester, PhoneNumber
+FROM StudentInformation
+ORDER BY Department ASC, StudentName ASC;
